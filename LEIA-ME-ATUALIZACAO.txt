@@ -1,0 +1,20 @@
+CONTROLE DE CHAVES V2
+
+Alterações:
+- Campo SENHA separado.
+- Senha agora aparece no link normal.
+- Removida a mensagem "Disponível somente no administrativo".
+- Admin permite cadastrar e editar Acesso e Senha separadamente.
+- Dados recarregados a partir dos 2 arquivos enviados.
+
+Total de registros: 104
+Registros com senha preenchida: 53
+
+PARA ATUALIZAR O SITE QUE JÁ ESTÁ PUBLICADO:
+1. Supabase > SQL Editor > New query.
+2. Cole TODO o arquivo ATUALIZAR_SUPABASE_V2.sql.
+3. Run.
+4. No GitHub do Controle de Chaves, substitua:
+   - index.html
+   - admin.html
+5. config.js e o logo podem permanecer os mesmos.
