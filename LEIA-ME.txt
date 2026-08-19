@@ -1,0 +1,35 @@
+CONTROLE DE CHAVES — SHOPPING D + ARGOPLAN
+
+Dados importados:
+- Lojas fechadas, ou em obras.xlsx
+- Lojas com tapumes de senha.xlsx
+Total: 104 registros.
+
+ARQUIVOS PARA PUBLICAR NO GITHUB:
+- index.html
+- admin.html
+- config.js
+- argoplan-shoppingd.png
+
+BANCO:
+1. Abra o mesmo projeto Supabase.
+2. SQL Editor > New query.
+3. Cole TODO setup_controle_chaves.sql.
+4. Run.
+5. Aguarde "Success. No rows returned".
+
+SUGESTÃO DE NOVO REPOSITÓRIO GITHUB:
+Controle-Chaves-Shopping-D
+
+LINK NORMAL:
+https://SEU-USUARIO.github.io/Controle-Chaves-Shopping-D/
+
+LINK ADMIN:
+https://SEU-USUARIO.github.io/Controle-Chaves-Shopping-D/admin.html
+
+LOGIN ADMIN:
+E-mail: admin@shoppingd.com.br
+Senha: a mesma senha administrativa já definida no sistema anterior.
+
+SEGURANÇA:
+A página normal NÃO mostra senhas/códigos de acesso. Esses dados ficam disponíveis apenas na área administrativa.

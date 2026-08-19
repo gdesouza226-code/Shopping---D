@@ -1,0 +1,938 @@
+[
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Piso térreo",
+    "loja": "310",
+    "acesso": "Tapume (578)",
+    "localizacao": "Antiga Patel do Regina",
+    "observacoes": "Ao lado da Manu baby",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Piso térreo",
+    "loja": "313",
+    "acesso": "Chave",
+    "localizacao": "Ao lado da Chiquinho sorvetes",
+    "observacoes": "Antiga Piticas (Chave na central).",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Piso térreo",
+    "loja": "402",
+    "acesso": "858",
+    "localizacao": "Ao lado fmw",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1008/9",
+    "acesso": "Chave e senha (975)",
+    "localizacao": "Bloco A (Próximo a Caedu)",
+    "observacoes": "Depósito do Marketing. (Chave na central)",
+    "status": "VAGA/EM NOSSO USO"
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1010",
+    "acesso": "Chave",
+    "localizacao": "Bloco A (Próximo a Caedu)",
+    "observacoes": "Depósito do Marketing. C. Aliança (Chave na central)",
+    "status": "ALUGADA/DEPÓSITO LOJISTA"
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1011",
+    "acesso": "Lona aberta",
+    "localizacao": "Bloco B (próximo a Play no drink)",
+    "observacoes": "Vaga (sem chave)",
+    "status": "Alugada / Em obra"
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1012",
+    "acesso": "Chave",
+    "localizacao": "Em frente a escada rolante única",
+    "observacoes": "Vaga (porta de vidro e chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1015",
+    "acesso": "?",
+    "localizacao": "?",
+    "observacoes": "?",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1017/20",
+    "acesso": "senha (410)",
+    "localizacao": "Em frente o Cruzeiro bar",
+    "observacoes": "Depósito do Marketing. (Chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1021/25",
+    "acesso": "Chave e senha (970)",
+    "localizacao": "Em frente o Cruzeiro bar",
+    "observacoes": "Antigo restaurante MOCOTÓ (Chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1039/40",
+    "acesso": "Controle",
+    "localizacao": "Em frente a escada fixa",
+    "observacoes": "Vaga(Antigo Taka-Taka)Controle com manutenção Alamo",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1044",
+    "acesso": "Senha (083)",
+    "localizacao": "Ao lado do B.Burger",
+    "observacoes": "Vaga",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1045",
+    "acesso": "Chave",
+    "localizacao": "Antiga B.burguer",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1109",
+    "acesso": "Chave",
+    "localizacao": "Ao lado da loja Renata",
+    "observacoes": "Sala do Bombeiros",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1051",
+    "acesso": "Tapume (192)",
+    "localizacao": "Ao lado da Maremana",
+    "observacoes": "Chave porta das fundos na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1054",
+    "acesso": "Chave e senha (240)",
+    "localizacao": "Antiga Ice Mellow",
+    "observacoes": "Vaga (Chave do tapume na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1054 -A",
+    "acesso": "Controle e senha (306)",
+    "localizacao": "Antiga Smart case",
+    "observacoes": "Controle e chave na central - cantinho do bem",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1104 / 06",
+    "acesso": "ANTIGA CAIXA",
+    "localizacao": "",
+    "observacoes": "Chave e Controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1108",
+    "acesso": "Tapume e Controle",
+    "localizacao": "Antiga Zen Zen",
+    "observacoes": "Chave e Controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1113/14",
+    "acesso": "?",
+    "localizacao": "?",
+    "observacoes": "?",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1117",
+    "acesso": "Controle",
+    "localizacao": "Antiga Hering",
+    "observacoes": "Labirinto dos desafios (Copia do controle na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1121",
+    "acesso": "Tapume",
+    "localizacao": "Antiga Mansão das Noivas",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1209",
+    "acesso": "Cadeado",
+    "localizacao": "Em frente a Pontal",
+    "observacoes": "Deposito verzani limpeza",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1217",
+    "acesso": "Chave Porta de vidro",
+    "localizacao": "Antiga Dhanda Plus size",
+    "observacoes": "vaga chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1218",
+    "acesso": "Chave Porta de vidro",
+    "localizacao": "Ao lado da Dhanda plus size",
+    "observacoes": "ANTIGO Deposito Cacau show",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1219/20",
+    "acesso": "Chave",
+    "localizacao": "Antiga Mk Danças",
+    "observacoes": "Alugada, termo entregue para Jaime Arocha",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1223",
+    "acesso": "Chave e Tapume (947)",
+    "localizacao": "Antiga Shop Black",
+    "observacoes": "Cadeado com senha (vitrine sem tapume)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1221",
+    "acesso": "Chave e Tapume (947)",
+    "localizacao": "Antiga Shop Black",
+    "observacoes": "Cadeado com senha (vitrine sem tapume)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1224",
+    "acesso": "Chave e controle (787)",
+    "localizacao": "Ao lado da Le Postiche",
+    "observacoes": "Vaga (chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1225/1226",
+    "acesso": "Chave e controle (559)",
+    "localizacao": "Antiga Le Postiche",
+    "observacoes": "Vaga (chave na central) - Cadeado na interna (559)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1300A",
+    "acesso": "Tapume, chave (793)",
+    "localizacao": "Ao lado da Star câmbio",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro Piso",
+    "loja": "1318/19",
+    "acesso": "Controle",
+    "localizacao": "Em frente o qsq Touti",
+    "observacoes": "Controle com Vest Pjamas",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2000",
+    "acesso": "Chave",
+    "localizacao": "Ao lado do bloco A",
+    "observacoes": "Chave na central senha do tapume 102",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2011",
+    "acesso": "Cadeado senha (102)",
+    "localizacao": "Em frente a bilheteria",
+    "observacoes": "Depósito do Marketing.",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "",
+    "loja": "2013/14",
+    "acesso": "Cadeado senha (216)",
+    "localizacao": "Antiga das Negas",
+    "observacoes": "Depósito do Marketing proximo a Renner.",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2012",
+    "acesso": "Cadeado senha (629)",
+    "localizacao": "Em frente a bilheteria",
+    "observacoes": "Depósito do Marketing.",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2015",
+    "acesso": "Controle",
+    "localizacao": "Ao lado do salão Negra Hair",
+    "observacoes": "Chave com Sr. David Vicent (Projeto Lemon)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2033/35",
+    "acesso": "Chave",
+    "localizacao": "Antigo SAC",
+    "observacoes": "Vaga chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2036",
+    "acesso": "Chave",
+    "localizacao": "Antiga Studio Premier",
+    "observacoes": "Chave na central \"Só abre com a ponta da chave\"",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2039",
+    "acesso": "Chave",
+    "localizacao": "Em frente a ADM",
+    "observacoes": "Fraldario provisorio (copia da chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2040",
+    "acesso": "Chave",
+    "localizacao": "Em frente a Código Girls",
+    "observacoes": "Base verzani limpeza (copia da chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2041",
+    "acesso": "Chave",
+    "localizacao": "Sala da Verzani segurança",
+    "observacoes": "copia da chave na central (claviculario A N°16)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2042",
+    "acesso": "Controle senha (029)",
+    "localizacao": "Ao Lado da Base Verzani",
+    "observacoes": "Espaço BK (Dinassauro)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2043",
+    "acesso": "Tapume",
+    "localizacao": "Ao lado da Roasted Potato",
+    "observacoes": "Chave na central e Lona na interna aberta",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2044",
+    "acesso": "Tapume",
+    "localizacao": "Ao lado da Vivenda do Camarão",
+    "observacoes": "Chave na central e Lona na interna aberta",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2047",
+    "acesso": "Cadeado senha (378)",
+    "localizacao": "entre mania de churrasco/spoleto",
+    "observacoes": "loja vaga",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2050",
+    "acesso": "Chave",
+    "localizacao": "Ao lado mei-mei",
+    "observacoes": "Salão do mania de churrasco(Copia da chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2056",
+    "acesso": "Chave",
+    "localizacao": "Ao lado aroma café",
+    "observacoes": "Cadeado (chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2057",
+    "acesso": "Controle",
+    "localizacao": "Antiga casa das alianças, ao lado do bloco K",
+    "observacoes": "Controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2057",
+    "acesso": "Tapume",
+    "localizacao": "Ao lado da casa das alianças",
+    "observacoes": "Depósito O Boticário (chave com lojista)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2059",
+    "acesso": "Tapume e Controle",
+    "localizacao": "Ao lado da Loja Pappu's",
+    "observacoes": "Chave na central e Porta dos fundos, senha 315",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2063",
+    "acesso": "Tapume e Controle (562)",
+    "localizacao": "Antiga loja Attlet",
+    "observacoes": "Chave e Controle - Porta dos fundo senha:562",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2064",
+    "acesso": "Controle e Chave (959)",
+    "localizacao": "Antigo evento invasão alien",
+    "observacoes": "Senha do cadeado da interna e controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2010/11",
+    "acesso": "?",
+    "localizacao": "?",
+    "observacoes": "?",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2120",
+    "acesso": "Tapume e Controle",
+    "localizacao": "Antiga loja Browbar",
+    "observacoes": "Controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2121",
+    "acesso": "Tapume",
+    "localizacao": "Ao lado da H Case",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2221",
+    "acesso": "Porta de vidro",
+    "localizacao": "Ao lado da morana",
+    "observacoes": "Vitrine da Le postiche",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2223",
+    "acesso": "Porta de vidro",
+    "localizacao": "SAC",
+    "observacoes": "SAC provisorio (chave com funcionarios do local)",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2224",
+    "acesso": "Porta de vidro",
+    "localizacao": "Antiga Vestipijamas",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2300",
+    "acesso": "Porta de aço",
+    "localizacao": "Antiga Remo Fenut",
+    "observacoes": "Vitrine FMW - controle com lojista",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2301",
+    "acesso": "Tapume e Porta de aço (614)",
+    "localizacao": "Antiga Johara Gold",
+    "observacoes": "Cadeado com senha e controle não veio para central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2302",
+    "acesso": "Controle",
+    "localizacao": "Ao lado da ADM",
+    "observacoes": "Depósito MiniSo",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2303/2304/2305",
+    "acesso": "?",
+    "localizacao": "?",
+    "observacoes": "?",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2312",
+    "acesso": "Lona",
+    "localizacao": "Ao lado do Burger King",
+    "observacoes": "Lona aberta (não possui chaves).",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2313",
+    "acesso": "Chave Porta de vidro",
+    "localizacao": "Antiga CVC",
+    "observacoes": "Vaga - Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2314",
+    "acesso": "Tapume, chave e controle",
+    "localizacao": "Antiga Home art",
+    "observacoes": "Vaga - Chave e controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2318",
+    "acesso": "Controle",
+    "localizacao": "Antiga casa das sapatilhas",
+    "observacoes": "Vaga- Controle na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2320",
+    "acesso": "Chave Porta de vidro",
+    "localizacao": "Antiga The Barber",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "intermediario",
+    "loja": "P1 e P2",
+    "acesso": "Vestiario S1",
+    "localizacao": "Bloco A (Entre Caedu e Inova)",
+    "observacoes": "Senha do cadeado 835",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Terro",
+    "loja": "315",
+    "acesso": "Cadeado senha (557)",
+    "localizacao": "Ao loda da americanas",
+    "observacoes": "Cadeado",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Primeiro piso",
+    "loja": "1060",
+    "acesso": "Chave com proprietario",
+    "localizacao": "Ao loda da madrinhas e convidadas",
+    "observacoes": "Chave para ser entregue",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "Segundo piso",
+    "loja": "2306/09",
+    "acesso": "loja ativa com material embalado",
+    "localizacao": "Ao loda da Burger King",
+    "observacoes": "Ativo",
+    "status": ""
+  },
+  {
+    "categoria": "Lojas fechadas / obras",
+    "piso": "",
+    "loja": "403/04",
+    "acesso": "FMW",
+    "localizacao": "Antiga FMW",
+    "observacoes": "Chave na central",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Depósito",
+    "acesso": "617",
+    "localizacao": "Depósito dos Bombeiros (Doca C)",
+    "observacoes": "Próximo o abrigo da General Walter",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "7474",
+    "localizacao": "Doca B",
+    "observacoes": "acesso de veiculos",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "6126",
+    "localizacao": "Saida 1",
+    "observacoes": "Saida de veiculos proximo a doca A",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "5136",
+    "localizacao": "Saida 2.2",
+    "observacoes": "Portaria 3 saida de veiculos da rampa cruzeiro",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "3496",
+    "localizacao": "Pedestre Portaria 3",
+    "observacoes": "Saida de pedestre",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "4127",
+    "localizacao": "Saida 3 veiculos",
+    "observacoes": "Saida de veiculos",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "6480",
+    "localizacao": "Saida 4 veiculos",
+    "observacoes": "Saida de veiculos",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Térreo",
+    "loja": "Portão",
+    "acesso": "6340",
+    "localizacao": "Portão de pedestres (P2)",
+    "observacoes": "Entre docas A e B",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "intermediário",
+    "loja": "Vestiário",
+    "acesso": "",
+    "localizacao": "Bloco K, entre piso 1 e 2",
+    "observacoes": "Vestiário masculino",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1008/9",
+    "acesso": "975",
+    "localizacao": "Bloco A (Próximo a Caedu)",
+    "observacoes": "Depósito do Marketing. (Chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1021/25",
+    "acesso": "970",
+    "localizacao": "Em frente o cruzeiros bar",
+    "observacoes": "Antigo restaurante Mocotó ( Chave na central)",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1044",
+    "acesso": "83",
+    "localizacao": "Ao lado da B.Burger",
+    "observacoes": "Vaga",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1054",
+    "acesso": "240",
+    "localizacao": "Antiga Ice mellow",
+    "observacoes": "Vaga",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1054 - A",
+    "acesso": "306",
+    "localizacao": "Cantinho do bem",
+    "observacoes": "Doações",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1300-A",
+    "acesso": "793",
+    "localizacao": "Espaço descanso/carregar celular",
+    "observacoes": "Cadeado da porta dos fundos",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1209",
+    "acesso": "424",
+    "localizacao": "Deposito da cacau show",
+    "observacoes": "chave esta com lojista",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Primeiro Piso",
+    "loja": "1224",
+    "acesso": "787",
+    "localizacao": "Ao lado da Le Postiche",
+    "observacoes": "Vaga/tapume Mei Mei, Controle da porta de aço na central",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2000",
+    "acesso": "102",
+    "localizacao": "FUTURA ACADEMIA",
+    "observacoes": "Chave do tapume e loja na central",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2011",
+    "acesso": "102",
+    "localizacao": "Em frente a bilheteria do Cinemark",
+    "observacoes": "Vaga (tapume Mc Donald's)",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2012",
+    "acesso": "629",
+    "localizacao": "Em frente a bilheteria do Cinemark",
+    "observacoes": "Depósito do Marketing",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2042 / 2043",
+    "acesso": "29",
+    "localizacao": "Ao lado da Roasted Potato",
+    "observacoes": "Evento Dinossauro BK (Cadeado Porta dos fundos)",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2047",
+    "acesso": "378",
+    "localizacao": "Ao lado da Spoleto",
+    "observacoes": "Vaga",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2050/51",
+    "acesso": "377",
+    "localizacao": "Ao lado da Mania de Churrasco",
+    "observacoes": "Em obra",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2059",
+    "acesso": "315",
+    "localizacao": "Ao lado da Loja Pappu's",
+    "observacoes": "Espaço Coworking Porta dos fundos, senha 315",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2312-A",
+    "acesso": "297",
+    "localizacao": "AO LADO DO BURGUER KING",
+    "observacoes": "ANTIGA SUBWAY - Espaço descanso",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2315",
+    "acesso": "0",
+    "localizacao": "Ao lado da World Tênis",
+    "observacoes": "Porta de aço por dentro do tapume (Em uso da loja Atlett)",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2030",
+    "acesso": "377",
+    "localizacao": "FUTURA FACULDADE",
+    "observacoes": "Tapume ao lado do poupa tempo",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Segundo piso",
+    "loja": "2064",
+    "acesso": "959",
+    "localizacao": "Ao lado da loja Atlett",
+    "observacoes": "Vaga - Area de descanso",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "G1",
+    "loja": "LOCALIZA",
+    "acesso": "2779",
+    "localizacao": "PORTÃO BLOCO D",
+    "observacoes": "Acesso de veículos",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "G2",
+    "loja": "Bloco C",
+    "acesso": "1822",
+    "localizacao": "Atrás da porta corta fogo",
+    "observacoes": "Depósito vago",
+    "status": ""
+  },
+  {
+    "categoria": "Tapumes / senhas",
+    "piso": "Praça 1",
+    "loja": "Piso 1",
+    "acesso": "781",
+    "localizacao": "",
+    "observacoes": "Loja vaga",
+    "status": ""
+  }
+]

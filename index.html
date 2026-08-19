@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Controle de Chaves | Shopping D</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef4f5;color:#15333d}
+.top{background:linear-gradient(135deg,#123f4b,#0a667e);padding:22px 16px 62px}.brand{max-width:1000px;margin:auto;text-align:center}
+.brand img{width:min(355px,90vw);border-radius:6px;box-shadow:0 8px 28px rgba(0,0,0,.15)}
+.panel{max-width:1100px;margin:-35px auto 30px;background:#fff;border-radius:18px;padding:24px;box-shadow:0 14px 40px rgba(20,55,65,.16)}
+h1{margin:0;text-align:center;font-size:clamp(26px,5vw,40px);color:#0f5266}.subtitle{text-align:center;color:#59717a;margin:7px 0 20px}
+.search{display:grid;grid-template-columns:1fr auto;gap:10px}.search input{padding:15px;border:2px solid #c9dadd;border-radius:12px;font-size:16px}
+button{border:0;border-radius:12px;padding:0 22px;background:#e95f17;color:#fff;font-weight:700;cursor:pointer}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.filters select{padding:10px;border:1px solid #c9dadd;border-radius:10px;background:#fff}
+.count{margin-left:auto;color:#607981;align-self:center}.cards{display:grid;gap:11px}.card{border:1px solid #d7e3e6;border-radius:13px;padding:15px}
+.head{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.loja{font-size:20px;font-weight:800;color:#163e49}.pill{background:#edf4f5;color:#607981;padding:6px 9px;border-radius:999px;font-size:13px}
+.cat{background:#eaf5f7;color:#0f5266}.grid{display:grid;grid-template-columns:1.2fr 1.5fr 2fr;gap:12px;margin-top:12px}.label{font-size:11px;text-transform:uppercase;color:#789099;font-weight:700}.value{margin-top:3px}
+.restricted{color:#9a5b00;font-weight:700}.status{margin-top:10px;padding-top:10px;border-top:1px solid #edf0f1;font-size:13px}
+.error{display:none;background:#fff0f0;border:1px solid #efc1c1;color:#7b2525;padding:12px;border-radius:10px;margin:12px 0}
+footer{text-align:center;color:#71868d;padding:0 15px 28px;font-size:13px}
+@media(max-width:700px){.panel{margin:-35px 12px 24px;padding:18px}.search{grid-template-columns:1fr}.search button{height:48px}.grid{grid-template-columns:1fr}.count{margin-left:0}}
+</style></head>
+<body>
+<header class="top"><div class="brand"><img src="argoplan-shoppingd.png" alt="Argoplan e Shopping D"></div></header>
+<main class="panel">
+<h1>Controle de Chaves</h1>
+<p class="subtitle">Shopping D • Consulta de lojas, acessos e localizações</p>
+<div class="search"><input id="q" placeholder="Pesquise loja, piso, localização ou observação..."><button id="btn">Buscar</button></div>
+<div class="filters">
+<select id="categoria"><option value="">Todas as categorias</option></select>
+<select id="piso"><option value="">Todos os pisos</option></select>
+<span class="count" id="count"></span>
+</div>
+<div id="error" class="error"></div>
+<section id="cards" class="cards"></section>
+</main>
+<footer>Shopping D • Argoplan • Consulta somente leitura</footer>
+<script src="config.js"></script>
+<script>
+let dados=[]; const q=document.getElementById('q'), cat=document.getElementById('categoria'), piso=document.getElementById('piso'), cards=document.getElementById('cards');
+const h=()=>({apikey:APP_CONFIG.SUPABASE_KEY,Authorization:'Bearer '+APP_CONFIG.SUPABASE_KEY});
+const norm=s=>(s||'').toString().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+async function load(){
+ try{
+  const r=await fetch(APP_CONFIG.SUPABASE_URL+'/rest/v1/controle_chaves?select=id,categoria,piso,loja,localizacao,observacoes,status&order=piso.asc,loja.asc',{headers:h()});
+  if(!r.ok) throw new Error(await r.text()); dados=await r.json();
+  [...new Set(dados.map(x=>x.categoria).filter(Boolean))].sort().forEach(v=>cat.add(new Option(v,v)));
+  [...new Set(dados.map(x=>x.piso).filter(Boolean))].sort().forEach(v=>piso.add(new Option(v,v)));
+  render();
+ }catch(e){document.getElementById('error').style.display='block';document.getElementById('error').textContent='Não foi possível carregar o controle online.'}
+}
+function esc(s){return (s||'').toString().replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
+function render(){
+ const t=norm(q.value), c=cat.value, p=piso.value;
+ const f=dados.filter(x=>(!c||x.categoria===c)&&(!p||x.piso===p)&&(!t||[x.piso,x.loja,x.localizacao,x.observacoes,x.status,x.categoria].some(v=>norm(v).includes(t))));
+ document.getElementById('count').textContent=f.length+(f.length===1?' registro':' registros');
+ cards.innerHTML=f.length?'':'<div style="text-align:center;padding:30px;color:#607981">Nenhum registro encontrado.</div>';
+ f.forEach(x=>{
+  const a=document.createElement('article');a.className='card';
+  a.innerHTML=`<div class="head"><span class="loja">${esc(x.loja||'Sem identificação')}</span><span class="pill">${esc(x.piso||'Sem piso')}</span><span class="pill cat">${esc(x.categoria||'')}</span></div>
+  <div class="grid"><div><div class="label">Acesso / Senha</div><div class="value restricted">🔒 Disponível somente no administrativo</div></div>
+  <div><div class="label">Localização</div><div class="value">${esc(x.localizacao||'-')}</div></div>
+  <div><div class="label">Observações</div><div class="value">${esc(x.observacoes||'-')}</div></div></div>
+  ${x.status?`<div class="status"><b>Status:</b> ${esc(x.status)}</div>`:''}`;
+  cards.appendChild(a);
+ });
+}
+document.getElementById('btn').onclick=render;q.oninput=render;cat.onchange=render;piso.onchange=render;load();
+</script></body></html>
